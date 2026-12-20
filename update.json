@@ -1,0 +1,30 @@
+{
+  "version": "1.1.2",
+  "tag": "v1.1.2",
+  "date": "2026-12-20T15:03:10Z",
+  "notes": "- Проверка обновлений больше не упирается в лимит GitHub: сведения о новой версии берутся из подписанного файла на GitHub Pages\n- В «Источниках TMDB» карточка «Текущие маршруты» больше не висит на «Проверяем…»\n- Скачанное обновление сверяется по контрольной сумме перед установкой\n\nПодробнее:\n\n- Если GitHub Pages и его зеркало недоступны, приложение проверяет обновления прежним способом.\n- Карточка маршрутов сама проверяет источники при открытии экрана и при смене режима и показывает адрес или «Не отвечает».\n",
+  "issued": "2026-12-20T15:03:08.832596Z",
+  "apks": [
+    {
+      "name": "plasma-1.1.2-arm64-v8a.apk",
+      "abi": "arm64-v8a",
+      "size": 38423108,
+      "sha256": "87af0703c7fabae0b52eb1182f8defce6fd12b6446218b4ca972929fca9a9e5a",
+      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.2/plasma-1.1.2-arm64-v8a.apk"
+    },
+    {
+      "name": "plasma-1.1.2-armeabi-v7a.apk",
+      "abi": "armeabi-v7a",
+      "size": 33192540,
+      "sha256": "f5c4c11e1b01683136e90de112611ccd8d82af7122d903c374edc52db6c6a720",
+      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.2/plasma-1.1.2-armeabi-v7a.apk"
+    },
+    {
+      "name": "plasma-1.1.2-universal.apk",
+      "abi": "universal",
+      "size": 58801653,
+      "sha256": "90de76756c5dd0ee8c8a0b3012839ccde5134aadc875e81dce40f2d6f53a9e29",
+      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.2/plasma-1.1.2-universal.apk"
+    }
+  ]
+}
