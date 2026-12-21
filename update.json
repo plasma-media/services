@@ -1,30 +1,30 @@
 {
-  "version": "1.1.3",
-  "tag": "v1.1.3",
-  "date": "2026-12-20T19:46:52Z",
-  "notes": "- Встроенный торрент-движок реже останавливается на буферизацию: каждому пиру отправляется больше запросов одновременно, поэтому поток набирает скорость и при нестабильной сети\n- Во время просмотра Wi-Fi больше не уходит в энергосбережение\n- В «Параметрах движка» больше нет выбора профиля раздачи: движок всегда работает в одном режиме, настроенном на плавное воспроизведение\n\nПодробнее:\n\n- Движок обновлён до nuvio-engine 0.1.9-plasma.2.\n- Wi-Fi остаётся активным, пока поток готовится и воспроизводится.\n- Ранее выбранный профиль больше не учитывается. Объём кеша в памяти по-прежнему выбирается в «Параметрах движка».\n",
-  "issued": "2026-12-20T19:46:51.174021Z",
+  "version": "1.1.4",
+  "tag": "v1.1.4",
+  "date": "2026-12-21T07:51:02Z",
+  "notes": "- На главной ряд «Рекомендуем вам» обновляется сразу, даже если фокус стоит на плашке обновления\n- При переходе в ряд, где вы ещё не были, фокус встаёт на первую карточку\n\nПодробнее:\n\n- В ряду, где вы уже были, фокус возвращается на последнюю выбранную карточку.\n- Переходы вверх и вниз с плашки обновления рекомендаций работают по тому же правилу.\n",
+  "issued": "2026-12-21T07:51:00.551260Z",
   "apks": [
     {
-      "name": "plasma-1.1.3-arm64-v8a.apk",
+      "name": "plasma-1.1.4-arm64-v8a.apk",
       "abi": "arm64-v8a",
       "size": 38423108,
-      "sha256": "ca0bf39f11baef2d84084e55aff2818a8e7603a1d7ab6c1a68d8663e7a56651d",
-      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.3/plasma-1.1.3-arm64-v8a.apk"
+      "sha256": "85b7fc850970392f44ebfb440209e0ad7dad6cce3dc94e105d5253b899a8a18e",
+      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.4/plasma-1.1.4-arm64-v8a.apk"
     },
     {
-      "name": "plasma-1.1.3-armeabi-v7a.apk",
+      "name": "plasma-1.1.4-armeabi-v7a.apk",
       "abi": "armeabi-v7a",
       "size": 33192540,
-      "sha256": "e91b8b12ebdb8a6bc8eedcd471af3b57389da3d25ddc9598aa3a572fbd9ca4da",
-      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.3/plasma-1.1.3-armeabi-v7a.apk"
+      "sha256": "bf526f332874f8a93d5a91d453aa5db67fb215047fe5b7706e5ba99db941739d",
+      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.4/plasma-1.1.4-armeabi-v7a.apk"
     },
     {
-      "name": "plasma-1.1.3-universal.apk",
+      "name": "plasma-1.1.4-universal.apk",
       "abi": "universal",
       "size": 58801653,
-      "sha256": "f543218c402c2845fe31fb5e787ab31ad9f5ae517a48ed58dd3c53bc569a7ba6",
-      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.3/plasma-1.1.3-universal.apk"
+      "sha256": "5f338fd4ad5e817921bf9b7356ba15a2effcdadeefbbd46e9faa4b84f54c885e",
+      "url": "https://github.com/plasma-media/plasma-android/releases/download/v1.1.4/plasma-1.1.4-universal.apk"
     }
   ]
 }
